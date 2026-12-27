@@ -1,0 +1,125 @@
+import type { CreditRecord } from "@/types/cosmos";
+
+export const SCIENTIFIC_SOURCES = [
+  {
+    name: "NASA Planetary Fact Sheet & Solar System Exploration",
+    url: "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    description: "Baseline planetary diameters, masses, surface gravity, temperatures, orbital periods, and atmospheric compositions.",
+  },
+  {
+    name: "NASA Image and Video Library",
+    url: "https://images.nasa.gov/",
+    description: "Public-domain archival mission photography (Apollo, Voyager, Hubble, Curiosity, Perseverance, Cassini, New Horizons).",
+  },
+  {
+    name: "Space Telescope Science Institute (JWST / Hubble)",
+    url: "https://webbtelescope.org/",
+    description: "Deep-field infrared observations including Pillars of Creation, Cassiopeia A, and SMACS 0723.",
+  },
+  {
+    name: "Event Horizon Telescope Collaboration",
+    url: "https://eventhorizontelescope.org/",
+    description: "First radio-interferometric shadow image of Sagittarius A* (released May 2022, CC BY 4.0).",
+  },
+  {
+    name: "Indian Space Research Organisation (ISRO)",
+    url: "https://www.isro.gov.in/",
+    description: "Verified mission profiles and imagery for Chandrayaan-3, Mangalyaan (MOM), and Aditya-L1 under GODL-India.",
+  },
+  {
+    name: "International Astronomical Union (IAU)",
+    url: "https://www.iau.org/",
+    description: "Official planetary classifications, astronomical unit definitions, and nomenclature standards.",
+  },
+  {
+    name: "Solar System Scope Textures",
+    url: "https://www.solarsystemscope.com/textures/",
+    description: "High-resolution equirectangular planetary maps and cloud layers licensed under CC BY 4.0.",
+  },
+];
+
+export const ASSET_CREDITS: CreditRecord[] = [
+  {
+    id: "earth-hero",
+    asset: "Blue Marble Earth & Solar System Textures",
+    source: "NASA / Solar System Scope",
+    license: "Public Domain / CC BY 4.0",
+    usage: "Homepage 3D Hero, static fallback, and 3D Solar System planets",
+    url: "https://www.solarsystemscope.com/textures/",
+  },
+  {
+    id: "milky-way",
+    asset: "Milky Way Arch",
+    source: "Wikimedia Commons / ESO",
+    license: "CC BY 4.0",
+    usage: "Deep Space Explorer — Milky Way section",
+    url: "https://commons.wikimedia.org/wiki/File:Milky_Way_Arch.jpg",
+  },
+  {
+    id: "jwst-deep",
+    asset: "Pillars of Creation, Cassiopeia A & SMACS 0723",
+    source: "NASA, ESA, CSA, STScI (JWST)",
+    license: "Public Domain",
+    usage: "Deep Space Explorer, Timeline & Encyclopedia",
+    url: "https://webbtelescope.org/",
+  },
+  {
+    id: "hubble-nebulae",
+    asset: "Orion Nebula, Crab Nebula & Eagle Nebula Spire",
+    source: "NASA, ESA & STScI / Hubble Heritage Team",
+    license: "Public Domain",
+    usage: "Deep Space Explorer & Encyclopedia",
+    url: "https://images.nasa.gov/",
+  },
+  {
+    id: "sgr-a",
+    asset: "Sagittarius A* Black Hole Shadow",
+    source: "Event Horizon Telescope Collaboration",
+    license: "CC BY 4.0",
+    usage: "Deep Space Explorer, Black Hole page & Encyclopedia",
+    url: "https://eventhorizontelescope.org/",
+    notes: "Radio-interferometry image reconstruction, not an optical photograph.",
+  },
+  {
+    id: "chandra-vela",
+    asset: "Vela Pulsar Jet",
+    source: "NASA / CXC / Univ. of Toronto / M. Durant et al.",
+    license: "Public Domain",
+    usage: "Deep Space Explorer — Neutron Stars",
+    url: "https://chandra.harvard.edu/",
+  },
+  {
+    id: "trappist-concept",
+    asset: "TRAPPIST-1 System",
+    source: "NASA / JPL-Caltech",
+    license: "Public Domain",
+    usage: "Deep Space Explorer & Encyclopedia",
+    url: "https://exoplanets.nasa.gov/",
+    notes: "Clearly labeled as an official NASA artist concept.",
+  },
+  {
+    id: "nasa-missions",
+    asset: "Apollo 11, Voyager 1 & 2, Hubble, JWST, Curiosity, Perseverance, Cassini, New Horizons",
+    source: "NASA / JPL-Caltech / ESA / JHU APL / SwRI",
+    license: "Public Domain",
+    usage: "Space Missions archive & Cosmic Timeline",
+    url: "https://images.nasa.gov/",
+  },
+  {
+    id: "isro-missions",
+    asset: "Chandrayaan-3, Mangalyaan (MOM) & Aditya-L1",
+    source: "ISRO via Wikimedia Commons",
+    license: "GODL-India",
+    usage: "Space Missions archive",
+    url: "https://www.isro.gov.in/",
+  },
+  {
+    id: "black-hole-viz",
+    asset: "Interactive 3D Black Hole Simulation",
+    source: "COSMOS Real-Time WebGL Shader",
+    license: "Original Project Code",
+    usage: "Black Hole Explorer interactive visualization",
+    url: "/black-holes",
+    notes: "Artistic/scientific visualization inspired by general relativity — explicitly distinguished from EHT radio imagery.",
+  },
+];
